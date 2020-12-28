@@ -42,6 +42,8 @@ Use can also use arrow keys.
 * `>>`: Indent once
     * `2>>`: Indent twice (can use any number)
 * `<<`: Unindent
+* `==`: re-indent current line
+* `=%`: re-indent block within `(`, `{`, `[`
 * `zo`: open fold
 * `zc`: close fold
 
