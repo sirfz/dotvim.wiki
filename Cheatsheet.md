@@ -31,3 +31,18 @@ Use can also use arrow keys.
 * `[c`: previous diff
 * `CTRL`+`h`: switch to left pane (can use `j`, `k`, `l`)
 
+## LeaderF
+* `\` + `ff`: Open LeaderF file search
+    * `CTRL`+`j`: move file selection down (`k` for up)
+* `\` + `fm`: Open move recently used files list
+* `\` + `fb`: Open list of open buffers
+
+# Quick formatting
+
+* `>>`: Indent once
+    * `2>>`: Indent twice (can use any number)
+* `<<`: Unindent
+* `zo`: open fold
+* `zc`: close fold
+
+
