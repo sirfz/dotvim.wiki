@@ -12,8 +12,8 @@ Use can also use arrow keys.
 * `^`: move to the first non-blank character of the line
 * `}`: jump to next paragraph/block
 * `{`: jump to previous paragraph/block
-* `f` + `<char>`: move cursor to `<char>`
-* `t` + `<char>`: move cursor right before `<char>`
+* `fx`: move cursor to next occurrence of `x` (can use any character)
+* `tx`: move cursor right before next occurrence of `x`
 * `%`: move to matching character (default supported pairs: '()', '{}', '[]' - use :h matchpairs in vim for more info)
 
 * `gg`: move to top of file
