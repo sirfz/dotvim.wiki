@@ -12,13 +12,22 @@ Use can also use arrow keys.
 * `^`: move to the first non-blank character of the line
 * `}`: jump to next paragraph/block
 * `{`: jump to previous paragraph/block
-* `fx`: move cursor to next occurrence of `x` (can use any character)
-* `tx`: move cursor right before next occurrence of `x`
 * `%`: move to matching character (default supported pairs: '()', '{}', '[]' - use :h matchpairs in vim for more info)
 
 * `gg`: move to top of file
 * `G`: move to bottom of file
 * `M`: move to middle of file
+
+## Search
+
+* `#`: find word under cursor
+* `/`: Enter search string
+* `?`: Same as `/` but search backwards
+* `n`: move to next search match
+* `N`: move to previous search match
+* `fx`: move cursor to next occurrence of `x` (can use any character)
+* `tx`: move cursor right before next occurrence of `x`
+* `coh`: toggle search highlighting on/off
 
 # Navigation
 
